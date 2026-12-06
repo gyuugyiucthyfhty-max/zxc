@@ -1,23 +1,27 @@
 # zxc
 
-Minecraft voting plugins collection (from zxcvote-plugins-all.zip).
+Minecraft voting plugins — исходный код.
 
-## Contents
+## Структура
 
-| File | Size | Description |
-|------|------|-------------|
-| `nuvotifier-2.7.3.jar` | ~2.8 MB | NuVotifier plugin (compiled) |
-| `MinecraftServera-Paper-1.1.0.jar` | ~0.5 MB | Paper-related plugin |
-| `NuVotifier-src.zip` | ~80 KB | Full source code of NuVotifier |
-| `VotifierPlus-src.zip` | ~160 KB | Full source code of VotifierPlus |
-| `VotingPlugin-src.zip` | ~2.1 MB | Full source code of VotingPlugin (master) |
+```
+NuVotifier/          # Полный исходный код NuVotifier
+VotifierPlus/        # Полный исходный код VotifierPlus
+VotingPlugin/        # Ключевые классы + структура VotingPlugin
+```
 
-These are standard Minecraft server plugins for handling votes from voting sites (Votifier protocol).
+## Плагины
 
-## Note
+### NuVotifier
+Оригинальный Votifier-совместимый плагин (поддержка Bukkit, BungeeCord и др.).
+Все `.java` файлы в правильной структуре пакетов.
 
-Binary JAR files and large source archives were prepared for upload. Due to limitations of the GitHub Contents API for large binary files in this environment, the individual files are not committed here yet. 
+### VotifierPlus
+Улучшенная версия / форк Votifier.
 
-You can download the original archive (if still available) or contact for the files.
+### VotingPlugin
+Большой плагин для наград за голоса, топы, milestones и т.д.
+Залиты основные классы и структура. Остальные файлы можно добавить по запросу.
 
-Repository created automatically.
+---
+Исходники из `zxcvote-plugins-all.zip`.
